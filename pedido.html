@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Haz tu pedido | Kiki Club</title>
+
+    <!-- Fuentes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Italianno&family=Libre+Baskerville:wght@400;700&family=Nothing+You+Could+Do&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- CSS principal -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- CSS del formulario -->
+    <link rel="stylesheet" href="css/pedido.css">
+</head>
+
+
+<body>
+
+
+    <!-- ============================= -->
+    <!--        BARRA SUPERIOR          -->
+    <!-- ============================= -->
+
+    <header class="pedido-nav">
+
+        <a href="index.html" class="volver">
+            ← volver
+        </a>
+
+        <a href="index.html" class="pedido-logo">
+            Kiki Club
+        </a>
+
+    </header>
+
+
+
+    <!-- ============================= -->
+    <!--           FORMULARIO           -->
+    <!-- ============================= -->
+
+    <main class="pedido-page">
+
+
+        <section class="pedido-header">
+
+            <p class="pedido-eyebrow">
+                cuéntanos tu idea ♡
+            </p>
+
+            <h1>
+                hagamos tu cartita
+            </h1>
+
+            <p class="pedido-intro">
+                Cuéntanos para quién es y cómo te la imaginas.
+                Nosotras nos encargaremos de darle vida.
+            </p>
+
+        </section>
+
+
+
+        <form id="pedido-form" class="pedido-form">
+
+
+            <!-- ============================= -->
+            <!--          DATOS PERSONALES      -->
+            <!-- ============================= -->
+
+            <section class="form-section">
+
+                <div class="section-number">
+                    01
+                </div>
+
+                <div class="section-title">
+
+                    <p>
+                        primero queremos conocerte
+                    </p>
+
+                    <h2>
+                        tus datos
+                    </h2>
+
+                </div>
+
+
+                <div class="form-grid">
+
+
+                    <div class="campo">
+
+                        <label for="nombre_completo">
+                            nombre completo *
+                        </label>
+
+                        <input
+                            type="text"
+                            id="nombre_completo"
+                            minlength="3"
+                            maxlength="120"
+                            required
+                        >
+
+                    </div>
+
+
+
+                    <div class="campo">
+
+                        <label for="rut">
+                            RUT
+                        </label>
+
+                        <input
+                            type="text"
+                            id="rut"
+                            maxlength="12"
+                            placeholder="12.345.678-9"
+                        >
+
+                    </div>
+
+
+
+                    <div class="campo">
+
+                        <label for="correo">
+                            correo electrónico *
+                        </label>
+
+                        <input
+                            type="email"
+                            id="correo"
+                            maxlength="254"
+                            required
+                        >
+
+                    </div>
+
+
+
+                    <div class="campo">
+
+                        <label for="telefono">
+                            teléfono *
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="telefono"
+                            minlength="8"
+                            maxlength="20"
+                            placeholder="+56 9..."
+                            required
+                        >
+
+                    </div>
+
+
+
+                    <div class="campo">
+
+                        <label for="instagram">
+                            instagram
+                        </label>
+
+                        <input
+                            type="text"
+                            id="instagram"
+                            maxlength="50"
+                            placeholder="@usuario"
+                        >
+
+                    </div>
+
+
+
+                    <div class="campo">
+
+                        <label for="metodo_contacto">
+                            ¿cómo prefieres que te contactemos? *
+                        </label>
+
+                        <select
+                            id="metodo_contacto"
+                            required
+                        >
+
+                            <option value="correo">
+                                correo
+                            </option>
+
+                            <option value="telefono">
+                                teléfono
+                            </option>
+
+                            <option value="instagram">
+                                instagram
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                </div>
+
+            </section>
+
+
+
+            <!-- ============================= -->
+            <!--             ENVÍO              -->
+            <!-- ============================= -->
+
+            <section class="form-section">
+
+                <div class="section-number">
+                    02
+                </div>
+
+                <div class="section-title">
+
+                    <p>
+                        ¿hacia dónde viajará?
+                    </p>
+
+                    <h2>
+                        envío
+                    </h2>
+
+                </div>
+
+
+                <div class="form-grid">
+
+
+                    <div class="campo">
+
+                        <label for="region">
+                            región *
+                        </label>
+
+                        <select
+                            id="region"
+                            required
+                        >
+
+                            <option value="">
+                                selecciona una región
+                            </option>
+
+                            <option>Arica y Parinacota</option>
+                            <option>Tarapacá</option>
+                            <option>Antofagasta</option>
+                            <option>Atacama</option>
+                            <option>Coquimbo</option>
+                            <option>Valparaíso</option>
+
+                            <option>
+                                Metropolitana de Santiago
+                            </option>
+
+                            <option>
+                                Libertador General Bernardo O'Higgins
+                            </option>
+
+                            <option>Maule</option>
+                            <option>Ñuble</option>
+                            <option>Biobío</option>
+                            <option>La Araucanía</option>
+                            <option>Los Ríos</option>
+                            <option>Los Lagos</option>
+
+                            <option>
+                                Aysén del General Carlos Ibáñez del Campo
+                            </option>
+
+                            <option>
+                                Magallanes y de la Antártica Chilena
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+
+                    <div class="campo">
+
+                        <label for="comuna">
+                            comuna *
+                        </label>
+
+                        <input
+                            type="text"
+                            id="comuna"
+                            minlength="2"
+                            maxlength="100"
+                            required
+                        >
+
+                    </div>
+
+
+
+                    <div class="campo campo-grande">
+
+                        <label for="calle">
+                            calle *
+                        </label>
+
+                        <input
+                            type="text"
+                            id="calle"
+                            minlength="2"
+                            maxlength="150"
+                            required
+                        >
+
+                    </div>
+
+
+
+                    <div class="campo">
+
+                        <label for="numero">
+                            número *
+                        </label>
+
+                        <input
+                            type="text"
+                            id="numero"
+                            maxlength="20"
+                            required
+                        >
+
+                    </div>
+
+
+
+                    <div class="campo">
+
+                        <label for="departamento">
+                            departamento / casa
+                        </label>
+
+                        <input
+                            type="text"
+                            id="departamento"
+                            maxlength="30"
+                        >
+
+                    </div>
+
+
+
+                    <div class="campo campo-completo">
+
+                        <label for="referencia_direccion">
+                            referencia para encontrar la dirección
+                        </label>
+
+                        <input
+                            type="text"
+                            id="referencia_direccion"
+                            maxlength="300"
+                            placeholder="ej: casa verde al lado de..."
+                        >
+
+                    </div>
+
+
+                </div>
+
+            </section>
+
+
+
+            <!-- ============================= -->
+            <!--          LA CARTITA            -->
+            <!-- ============================= -->
+
+            <section class="form-section">
+
+                <div class="section-number">
+                    03
+                </div>
+
+                <div class="section-title">
+
+                    <p>
+                        ahora viene lo más bonito
+                    </p>
+
+                    <h2>
+                        tu cartita
+                    </h2>
+
+                </div>
+
+
+                <div class="form-grid">
+
+
+                    <div class="campo">
+
+                        <label for="tipo_carta">
+                            estilo de carta *
+                        </label>
+
+                        <select
+                            id="tipo_carta"
+                            required
+                        >
+
+                            <option value="personalizada">
+                                personalizada
+                            </option>
+
+                            <option value="floral">
+                                floral
+                            </option>
+
+                            <option value="vintage">
+                                vintage
+                            </option>
+
+                            <option value="minimalista">
+                                minimalista
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+
+                    <div class="campo">
+
+                        <label for="nombre_destinatario">
+                            nombre de quien la recibirá
+                        </label>
+
+                        <input
+                            type="text"
+                            id="nombre_destinatario"
+                            maxlength="120"
+                        >
+
+                    </div>
+
+
+
+                    <div class="campo">
+
+                        <label for="fecha_deseada">
+                            ¿para cuándo la necesitas?
+                        </label>
+
+                        <input
+                            type="date"
+                            id="fecha_deseada"
+                        >
+
+                    </div>
+
+
+
+                    <div class="campo campo-completo">
+
+                        <label for="mensaje">
+                            cuéntanos tu idea *
+                        </label>
+
+                        <textarea
+                            id="mensaje"
+                            minlength="5"
+                            maxlength="3000"
+                            required
+                            placeholder="Puedes contarnos la ocasión, sus gustos, colores favoritos, recuerdos, hobbies, personajes, flores, canciones..."
+                        ></textarea>
+
+                    </div>
+
+
+
+                    <div class="campo campo-completo">
+
+                        <label for="observaciones">
+                            ¿hay algo más que debamos saber?
+                        </label>
+
+                        <textarea
+                            id="observaciones"
+                            maxlength="1000"
+                            placeholder="cualquier detalle extra ♡"
+                        ></textarea>
+
+                    </div>
+
+
+                </div>
+
+            </section>
+
+
+
+            <!-- ============================= -->
+            <!--           PRIVACIDAD           -->
+            <!-- ============================= -->
+
+            <label class="privacidad">
+
+                <input
+                    type="checkbox"
+                    required
+                >
+
+                <span>
+                    Acepto que mis datos sean utilizados
+                    para gestionar mi pedido, contactarme
+                    y coordinar el envío.
+                </span>
+
+            </label>
+
+
+
+            <!-- ============================= -->
+            <!--             BOTÓN              -->
+            <!-- ============================= -->
+
+            <div class="enviar-area">
+
+                <button
+                    type="submit"
+                    id="submit-btn"
+                    class="enviar-pedido"
+                >
+
+                    enviar mi pedido ♡
+
+                </button>
+
+
+                <p
+                    id="form-status"
+                    class="form-status"
+                    aria-live="polite"
+                ></p>
+
+            </div>
+
+
+        </form>
+
+
+    </main>
+
+
+
+    <!-- Supabase -->
+
+    <script
+        src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2">
+    </script>
+
+
+    <script src="js/pedido.js"></script>
+
+
+</body>
+
+</html>

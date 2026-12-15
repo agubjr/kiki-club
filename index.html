@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kiki Club</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Italianno&family=Libre+Baskerville:wght@400;700&family=Nothing+You+Could+Do&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="topbar">
+  <a class="mini-logo" href="#inicio">Kiki Club</a>
+
+  <nav>
+    <a href="#que-trae">qué trae</a>
+    <a href="#cartitas">cartitas</a>
+    <a href="#como">cómo funciona</a>
+    <a class="nav-cta" href="pedido.html">quiero una ♡</a>
+  </nav>
+</header>
+
+<main>
+
+  <section class="hero" id="inicio">
+
+    <!-- =====================================================
+         STICKERS / IMÁGENES DECORATIVAS
+         Solo debes colocar tus archivos dentro de /img
+         con estos nombres:
+
+         img/img1.png
+         img/img2.png
+         img/img3.png
+         img/img4.png
+         img/img5.png
+         img/img6.png
+         img/img7.png
+         img/img8.png
+
+         Puedes agregar más copiando una línea.
+         ===================================================== -->
+
+    <img src="img/img1.png" class="sticker img1" alt="">
+    <img src="img/img2.png" class="sticker img2" alt="">
+    <img src="img/img3.png" class="sticker img3" alt="">
+    <img src="img/img4.png" class="sticker img4" alt="">
+    <img src="img/img5.png" class="sticker img5" alt="">
+    <img src="img/img6.png" class="sticker img6" alt="">
+    <img src="img/img7.png" class="sticker img7" alt="">
+    <img src="img/img8.png" class="sticker img8" alt="">
+
+    <!-- Contenido central -->
+    <div class="hero-center">
+
+      <!-- Logo principal -->
+      <img src="img/logo.png" class="brand-logo" alt="Logo Kiki Club">
+
+      <h1>Kiki Club</h1>
+
+      <p class="tagline">
+        papelería original · hecha por nosotras ♡
+      </p>
+
+      <a href="pedido.html" class="cta">
+        quiero mi carta ♡
+      </a>
+
+      <a href="#que-trae" class="down" aria-label="Bajar">
+        ⌄
+      </a>
+
+    </div>
+  </section>
+
+
+<section class="que-trae-section" id="que-trae">
+
+    <div class="que-trae-contenido">
+
+        <p class="eyebrow">
+            pequeños detalles, grandes historias
+        </p>
+
+        <h2>¿qué trae una cartita?</h2>
+
+        <p class="descripcion">
+            Cada sobre viene preparado con pequeños detalles
+            elegidos especialmente para ti ♡
+        </p>
+
+        <div class="contenido-sobre">
+
+            <div class="contenido-item">
+                <img src="img/contenido1.png" alt="Carta escrita">
+                <p>carta escrita ♡</p>
+            </div>
+
+            <div class="contenido-item">
+                <img src="img/contenido2.png" alt="Stickers">
+                <p>stickers</p>
+            </div>
+
+            <div class="contenido-item">
+                <img src="img/contenido3.png" alt="Mini calendario">
+                <p>mini calendario</p>
+            </div>
+
+            <div class="contenido-item">
+                <img src="img/contenido4.png" alt="Papeles decorativos">
+                <p>papeles decorativos</p>
+            </div>
+
+            <div class="contenido-item">
+                <img src="img/contenido5.png" alt="Sorpresas">
+                <p>sorpresitas ✦</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="hero-kiki">
+
+    <div class="borde borde-superior"></div>
+    <div class="borde borde-inferior"></div>
+    <div class="borde borde-izquierdo"></div>
+    <div class="borde borde-derecho"></div>
+
+    <div class="hero-contenido">
+
+        <p class="frase">
+            ninguna queda igual a otra
+        </p>
+
+        <h1>
+            cartitas Kiki Club
+        </h1>
+
+        <p class="descripcion">
+            Elegimos colores, recortes y detalles según los gustos
+            y la historia que quieras contar.
+        </p>
+
+    </div>
+
+</section>
+
+
+<section class="simple-section seccion-final" id="como">
+
+    <img
+        src="img/pajaro-volando.png"
+        alt=""
+        class="pajaro-volando"
+        id="pajaro-volando"
+    >
+
+    <div class="contenido-final">
+
+        <p class="eyebrow">
+            así funciona
+        </p>
+
+        <h2>
+            tú nos cuentas, nosotras la creamos
+        </h2>
+
+        <p>
+            Completa el formulario y coordinaremos contigo
+            el diseño, precio y envío.
+        </p>
+
+        <a href="pedido.html" class="cta">
+            comenzar mi pedido ✉
+        </a>
+
+    </div>
+
+</section>
+</main>
+<script>
+const seccion = document.querySelector(".seccion-final");
+const pajaro = document.querySelector("#pajaro-volando");
+
+function moverPajaro() {
+
+    if (!seccion || !pajaro) {
+        return;
+    }
+
+    const rect = seccion.getBoundingClientRect();
+    const altoPantalla = window.innerHeight;
+
+    // Progreso del scroll entre 0 y 1
+    let progreso =
+        (altoPantalla - rect.top)
+        / altoPantalla;
+
+    progreso = Math.max(
+        0,
+        Math.min(1, progreso)
+    );
+
+
+    /* -----------------------------
+       POSICIÓN INICIAL
+       ----------------------------- */
+
+    const inicio = -200;
+
+
+    /* -----------------------------
+       POSICIÓN FINAL
+
+       Queremos que quede dentro
+       de la pantalla, a la derecha.
+       ----------------------------- */
+
+    const margenDerecho = 20;
+
+    const final =
+        seccion.clientWidth
+        - pajaro.offsetWidth
+        - margenDerecho;
+
+
+    /* -----------------------------
+       MOVIMIENTO
+       ----------------------------- */
+
+    const x =
+        inicio +
+        progreso * (final - inicio);
+
+
+    pajaro.style.transform =
+        `translateX(${x}px)`;
+}
+
+
+window.addEventListener(
+    "scroll",
+    moverPajaro
+);
+
+window.addEventListener(
+    "resize",
+    moverPajaro
+);
+
+moverPajaro();
+</script>
+
+</body>
+</body>
+</html>

@@ -1,0 +1,757 @@
+:root {
+  --paper: #f8f1df;
+  --grid: rgba(113,128,87,.10);
+  --ink: #483f35;
+  --wine: #a63d57;
+  --pink: #e7aab7;
+  --yellow: #edd06f;
+  --green: #70885b;
+
+  --script: "Italianno", cursive;
+  --hand: "Nothing You Could Do", cursive;
+  --serif: "Libre Baskerville", Georgia, serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--serif);
+  color: var(--ink);
+  background: var(--paper);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* =========================================================
+   BARRA SUPERIOR
+   ========================================================= */
+
+.topbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+
+  height: 72px;
+  padding: 0 7vw;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background: rgba(248,241,223,.88);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(72,63,53,.08);
+}
+
+.mini-logo {
+  font-family: var(--script);
+  font-size: 2.25rem;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+
+  font-size: .82rem;
+  font-weight: 700;
+}
+
+.nav-cta,
+.cta {
+  border: 1.5px solid var(--ink);
+  box-shadow: 4px 5px 0 var(--ink);
+}
+
+.nav-cta {
+  padding: 10px 20px;
+  border-radius: 20px 25px;
+  background: var(--yellow);
+}
+
+
+/* =========================================================
+   PORTADA
+   ========================================================= */
+
+.hero {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+
+  display: grid;
+  place-items: center;
+
+  padding: 110px 20px 65px;
+
+  /* Fondo de hoja cuadriculada */
+  background:
+    linear-gradient(var(--grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px),
+    var(--paper);
+
+  background-size: 28px 28px;
+}
+
+.hero-center {
+  position: relative;
+  z-index: 10;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  text-align: center;
+}
+
+.brand-logo {
+  width: clamp(135px, 13vw, 205px);
+  aspect-ratio: 1;
+  object-fit: contain;
+
+  margin-bottom: 8px;
+}
+
+h1 {
+  font-family: var(--script);
+  font-size: clamp(7rem, 15vw, 13rem);
+  font-weight: 400;
+
+  line-height: .72;
+  color: var(--wine);
+}
+
+.tagline {
+  margin-top: 28px;
+
+  font-family: var(--hand);
+  font-size: clamp(.92rem, 1.5vw, 1.25rem);
+}
+
+.cta {
+  display: inline-flex;
+
+  margin-top: 34px;
+  padding: 13px 28px;
+
+  border-radius: 23px 27px;
+  background: var(--pink);
+
+  font-size: .9rem;
+  font-weight: 700;
+}
+
+.down {
+  margin-top: 35px;
+
+  font-size: 2.2rem;
+  opacity: .6;
+}
+
+
+/* =========================================================
+   STICKERS
+   Cada imagen es independiente.
+
+   Para cambiar una posición:
+   modifica top / bottom / left / right.
+
+   Para cambiar tamaño:
+   modifica width.
+
+   Para girar:
+   modifica rotate().
+   ========================================================= */
+
+.sticker {
+  position: absolute;
+  z-index: 2;
+
+  object-fit: contain;
+
+  pointer-events: none;
+  user-select: none;
+
+  filter: drop-shadow(
+    0 4px 3px rgba(70,63,53,.10)
+  );
+}
+
+
+/* IMG 1 — arriba izquierda */
+.img1 {
+  width: 145px;
+
+  top: 9%;
+  left: 3%;
+
+  transform: rotate(-7deg);
+}
+
+
+/* IMG 2 — arriba centro-izquierda */
+.img2 {
+  width: 95px;
+
+  top: 8%;
+  left: 26%;
+
+  transform: rotate(5deg);
+}
+
+
+/* IMG 3 — arriba derecha */
+.img3 {
+  width: 190px;
+
+  top: 13%;
+  right: 1%;
+
+  transform: rotate(5deg);
+}
+
+
+/* IMG 4 — centro izquierda */
+.img4 {
+  width: 175px;
+
+  top: 47%;
+  left: 7%;
+
+  transform: rotate(-8deg);
+}
+
+
+/* IMG 5 — abajo izquierda */
+.img5 {
+  width: 185px;
+
+  bottom: 2%;
+  left: 2%;
+
+  transform: rotate(2deg);
+}
+
+
+/* IMG 6 — abajo derecha */
+.img6 {
+  width: 170px;
+
+  right: 7%;
+  bottom: 3%;
+
+  transform: rotate(5deg);
+}
+
+
+/* IMG 7 — abajo centro-derecha */
+.img7 {
+  width: 100px;
+
+  right: 25%;
+  bottom: 7%;
+
+  transform: rotate(-5deg);
+}
+
+
+/* IMG 8 — derecha media-baja */
+.img8 {
+  width: 82px;
+
+  right: 2%;
+  bottom: 22%;
+
+  transform: rotate(6deg);
+}
+
+
+/* =========================================================
+   SECCIONES SIGUIENTES
+   ========================================================= */
+
+.simple-section {
+  min-height: 100vh;
+
+  padding: 110px 20px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+  background: #fffaf0;
+}
+
+.simple-section.alt {
+  background: #edf1dd;
+}
+
+.simple-section > * {
+  max-width: 760px;
+
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.eyebrow {
+  margin-bottom: 12px;
+
+  font-family: var(--hand);
+  color: var(--green);
+  font-size: 1.08rem;
+}
+
+h2 {
+  margin-bottom: 24px;
+
+  font-family: var(--script);
+  font-size: clamp(4rem, 8vw, 6.5rem);
+  font-weight: 400;
+
+  line-height: .9;
+  color: var(--wine);
+}
+
+.simple-section > p:last-of-type {
+  line-height: 1.8;
+  color: #685f54;
+}
+
+
+
+/* =========================================================
+   SECCIÓN ¿QUÉ TRAE UNA CARTITA?
+   ========================================================= */
+
+.que-trae-section {
+
+    min-height: calc(100vh - 72px);
+
+    padding: 70px 40px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #fffaf0;
+
+    text-align: center;
+}
+
+
+/* Todo el contenido de la sección */
+
+.que-trae-contenido {
+
+    width: 100%;
+    max-width: 1250px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+/* Texto pequeño */
+
+.que-trae-section .eyebrow {
+
+    margin-bottom: 12px;
+
+    font-family: var(--hand);
+    color: var(--green);
+
+    font-size: 1.1rem;
+}
+
+
+/* Título */
+
+.que-trae-section h2 {
+
+    margin: 0 0 22px 0;
+
+    font-family: var(--script);
+
+    font-size: clamp(
+        4rem,
+        7vw,
+        6.5rem
+    );
+
+    font-weight: 400;
+
+    line-height: 0.9;
+
+    color: var(--wine);
+}
+
+
+/* Descripción */
+
+.que-trae-section .descripcion {
+
+    max-width: 750px;
+
+    margin-bottom: 55px;
+
+    color: #685f54;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   FILA DE IMÁGENES
+   ========================================================= */
+
+.contenido-sobre {
+
+    width: 100%;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: flex-start;
+
+    gap: 35px;
+
+    flex-wrap: nowrap;
+}
+
+
+/* Cada elemento */
+
+.contenido-item {
+
+    width: 190px;
+
+    flex: 0 0 190px;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: flex-start;
+
+    text-align: center;
+}
+
+
+/* TODAS las imágenes tienen exactamente el mismo espacio */
+
+.contenido-item img {
+
+    width: 180px;
+    height: 180px;
+
+    object-fit: contain;
+
+    display: block;
+
+    filter:
+        drop-shadow(
+            0 6px 5px
+            rgba(70, 63, 53, 0.12)
+        );
+}
+
+
+/* Nombre debajo */
+
+.contenido-item p {
+
+    margin-top: 15px;
+
+    font-family: var(--hand);
+
+    font-size: 1.1rem;
+
+    color: var(--green);
+}
+
+.contenido-item:nth-child(1) {
+    transform: rotate(-4deg);
+}
+
+.contenido-item:nth-child(2) {
+    transform: rotate(3deg);
+}
+
+.contenido-item:nth-child(3) {
+    transform: rotate(-2deg);
+}
+
+.contenido-item:nth-child(4) {
+    transform: rotate(4deg);
+}
+
+.contenido-item:nth-child(5) {
+    transform: rotate(-3deg);
+}
+
+
+.hero-kiki {
+
+    --tamano-borde: 85px;
+
+    position: relative;
+
+    width: 100%;
+    min-height: 700px;
+
+    background-color: #f1f3df;
+
+    box-sizing: border-box;
+
+    /* Para que el texto no quede encima de los stickers */
+    padding:
+        calc(var(--tamano-borde) + 40px)
+        calc(var(--tamano-borde) + 40px);
+
+    overflow: hidden;
+}
+
+
+/* =========================
+   BORDES
+   ========================= */
+
+.borde {
+    position: absolute;
+
+    z-index: 1;
+
+    pointer-events: none;
+}
+
+
+/* SUPERIOR */
+.borde-superior {
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: var(--tamano-borde);
+
+    background-image: url("../img/stickers-top.jpg");
+    background-repeat: repeat-x;
+    background-size: auto 100%;
+}
+
+.borde-inferior {
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    height: var(--tamano-borde);
+
+    background-image: url("../img/stickers-bottom.jpg");
+    background-repeat: repeat-x;
+    background-size: auto 100%;
+}
+
+.borde-izquierdo {
+    top: var(--tamano-borde);
+    bottom: var(--tamano-borde);
+    left: 0;
+
+    width: var(--tamano-borde);
+
+    background-image: url("../img/stickers-left.jpg");
+    background-repeat: repeat-y;
+    background-size: 100% auto;
+}
+
+.borde-derecho {
+    top: var(--tamano-borde);
+    bottom: var(--tamano-borde);
+    right: 0;
+
+    width: var(--tamano-borde);
+
+    background-image: url("../img/stickers-right.jpg");
+    background-repeat: repeat-y;
+    background-size: 100% auto;
+}
+
+/* =========================
+   CONTENIDO
+   ========================= */
+
+.hero-contenido {
+
+    position: relative;
+
+    z-index: 2;
+
+    min-height: 500px;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+}
+/* =========================================================
+   CELULAR
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+    .que-trae-section {
+
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+
+    .contenido-sobre {
+
+        justify-content: flex-start;
+
+        overflow-x: auto;
+
+        padding:
+
+            15px
+            10px
+            30px;
+
+        scroll-snap-type: x mandatory;
+    }
+
+
+    .contenido-item {
+
+        flex: 0 0 170px;
+
+        scroll-snap-align: center;
+    }
+
+
+    .contenido-item img {
+
+        width: 160px;
+        height: 160px;
+    }
+
+}
+
+
+/* =========================================================
+   ÚLTIMA SECCIÓN
+   ========================================================= */
+
+.seccion-final {
+    position: relative;
+    overflow: hidden;
+
+    min-height: calc(100vh - 72px);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* Contenido de la sección */
+
+.contenido-final {
+    position: relative;
+    z-index: 2;
+
+    max-width: 850px;
+
+    text-align: center;
+}
+
+
+/* =========================================================
+   PÁJARO
+   ========================================================= */
+
+.pajaro-volando {
+    position: absolute;
+
+    top: 6%;
+    left: 0;
+
+    width: 170px;
+
+    z-index: 5;
+
+    pointer-events: none;
+
+    transform: translateX(-200px);
+
+    will-change: transform;
+}
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 800px) {
+
+  nav a:not(.nav-cta) {
+    display: none;
+  }
+
+  .hero {
+    min-height: 820px;
+  }
+
+  /* Ocultamos algunas imágenes para que no se vea saturado */
+  .img2,
+  .img7 {
+    display: none;
+  }
+
+  .img1 {
+    width: 95px;
+    left: -15px;
+  }
+
+  .img3 {
+    width: 125px;
+    right: -35px;
+  }
+
+  .img4 {
+    width: 110px;
+    left: -25px;
+    top: 58%;
+  }
+
+  .img5 {
+    width: 110px;
+    left: -20px;
+  }
+
+  .img6 {
+    width: 110px;
+    right: -20px;
+  }
+
+  .img8 {
+    width: 75px;
+    right: -15px;
+  }
+}
